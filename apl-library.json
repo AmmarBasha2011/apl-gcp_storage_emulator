@@ -1,20 +1,20 @@
 {
-  "name": "gcp_storage_emulator",
-  "package": "gcp-storage-emulator",
-  "version": "1.0.0",
-  "title": "مكتبة gcp_storage_emulator — مكتبة gcp_storage_emulator للغة APL للغة APL",
-  "description": "مكتبة gcp_storage_emulator للغة APL. كلمات عربية للغة APL تلف حزمة gcp_storage_emulator.",
-  "entry": "gcp_storage_emulator_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gcp-storage-emulator"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gcp_storage_emulator"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gcp_storage_emulator"
+ "name": "gcp_storage_emulator",
+ "package": "gcp-storage-emulator",
+ "version": "1.0.0",
+ "title": "مكتبة gcp_storage_emulator للغة APL",
+ "description": "مكتبة gcp_storage_emulator للغة APL. كلمات عربية للغة APL تلف حزمة gcp_storage_emulator.",
+ "entry": "gcp_storage_emulator_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gcp-storage-emulator"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gcp_storage_emulator"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gcp_storage_emulator"
 }
